@@ -1,0 +1,32 @@
+iframe{
+   position: sticky;
+   left: 1000px;
+    top: 20px; /* Sticks 20px from the top of the viewport */
+    width: 300px;
+    height: 150px;
+    border: 2px solid blue;}
+div{
+
+
+ width: 200px;
+height: 200px;
+border: 2px  solid rgb(218, 22, 22);
+background-color: aquamarine;
+}
+
+#absolute{
+     width: 500px;
+height: 100px;
+border: 5px  solid black;
+left:10px;
+bottom: 10px;
+position: absolute;
+}
+#fix{ width: 200x;
+height: 200px;
+border: 2px  solid black;
+left:100px;
+top: 250px;
+position: fixed;
+
+}
